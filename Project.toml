@@ -1,0 +1,10 @@
+name = "Dirac"
+uuid = "9d62286b-d51e-4631-8209-18d3d0879f26"
+version = "0.1.0"
+authors = ["Aryan Malhotra (AlmostAPhysicist)"]
+
+[deps]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[compat]
+Test = "1.11.0"
